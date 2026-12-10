@@ -6,7 +6,7 @@ A little description about me
 </h1>
 
 # 💫 About Me:
-🌱 I’m currently studying Computer Engineering at UNIZAR
+🌱 I’m Computer Engineer at UNIZAR
 
 👩‍💻 ¡Siempre lista para aprender y colaborar en proyectos emocionantes! Con habilidades destacadas en trabajo en equipo y una actitud proactiva, estoy comprometida a contribuir al éxito de cualquier proyecto en el que participe. Mi objetivo es crecer como desarrolladora y contribuir al mundo de la tecnología con soluciones innovadoras y creativas. 
 
